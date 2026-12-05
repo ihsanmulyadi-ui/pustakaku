@@ -104,8 +104,10 @@ async function openEpub(book, data) {
   const rendition = epub.renderTo(view, { width: '100%', height: '100%', flow: 'paginated', spread: 'none' });
   const restyle = () => {
     const dark = document.body.classList.contains('dark');
-    rendition.themes.override('color', dark ? '#ddd' : '#222', true);
-    rendition.themes.fontSize(fontSize + '%');
+    // keep the book's own colours and layout; only change them when dark mode is on
+    if (dark) { rendition.themes.override('color', '#ddd', true); rendition.themes.override('background', '#16181c', true); }
+    else { rendition.themes.override('color', ''); rendition.themes.override('background', ''); }
+    if (fontSize !== 100) rendition.themes.fontSize(fontSize + '%');
   };
   rendition.on('relocated', loc => {
     book.place = loc.start.cfi; db.put('books', book);
