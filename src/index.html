@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>PustakaKu</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="library">
+  <header><h1>PustakaKu</h1><label class="btn">+ Buku<input id="addBook" type="file" multiple hidden></label></header>
+  <ul id="books"></ul>
+  <p id="empty">Belum ada buku. Tekan "+ Buku" untuk menambahkan file PDF atau EPUB.</p>
+</section>
+<section id="reader" hidden>
+  <header><button id="back">←</button><span id="title"></span>
+    <button id="smaller">A−</button><button id="bigger">A+</button><button id="dark">◐</button></header>
+  <div id="view"></div>
+  <nav><button id="prev">‹ Sebelumnya</button><span id="pos"></span><button id="next">Berikutnya ›</button></nav>
+</section>
+<footer id="music">
+  <button id="play">▶</button><button id="skip">⏭</button><span id="track">Belum ada musik</span>
+  <label class="btn">+ Musik<input id="addMusic" type="file" accept="audio/*" multiple hidden></label>
+  <button id="clearMusic">✕</button>
+</footer>
+<button id="ask" hidden>Terjemahkan</button>
+<div id="sheet" hidden>
+  <p id="source"></p><p id="result"></p>
+  <div><button id="define">Kamus Inggris</button><button id="google">Cari di Google</button><button id="close">Tutup</button></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;font-family:system-ui,sans-serif;background:#f7f3ea;color:#222;height:100vh;height:100dvh;display:flex;flex-direction:column;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+body.dark{background:#16181c;color:#ddd}
+section{flex:1;min-height:0;display:flex;flex-direction:column}
+header,nav,footer{display:flex;align-items:center;gap:8px;padding:8px 12px}
+h1,#title,#track,#pos{flex:1;margin:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+h1{font-size:20px}#pos{text-align:center;font-size:13px}
+button,.btn{border:0;border-radius:8px;padding:10px 12px;background:#2f5d50;color:#fff;font-size:14px}
+#books{list-style:none;margin:0;padding:0 12px;overflow:auto}
+#books li{display:flex;gap:8px;align-items:center;padding:12px 0;border-bottom:1px solid #8884}
+#books li div{flex:1;min-width:0;overflow-wrap:anywhere}
+#empty{padding:0 16px}
+#view{flex:1;min-height:0;overflow:auto;position:relative}
+.page{position:relative;margin:0 auto}
+.page canvas{display:block}
+body.dark .page canvas{filter:invert(.9) hue-rotate(180deg)}
+.textLayer{position:absolute;inset:0;overflow:hidden;line-height:1;transform-origin:0 0}
+.textLayer span,.textLayer br{color:transparent;position:absolute;white-space:pre;transform-origin:0 0}
+.textLayer ::selection{background:#3b82f655}
+#music{border-top:1px solid #8884;font-size:13px}
+#ask{position:fixed;right:12px;bottom:130px;z-index:5;box-shadow:0 2px 10px #0006}
+#sheet{position:fixed;left:0;right:0;bottom:0;z-index:6;background:#fff;color:#222;padding:16px;border-radius:16px 16px 0 0;box-shadow:0 -4px 20px #0005;max-height:60%;overflow:auto}
+#sheet div{display:flex;gap:8px;flex-wrap:wrap}#source{color:#666;font-style:italic}#result{font-size:18px}
